@@ -13,8 +13,8 @@ Soluciones en C++ de exámenes y ejercicios del curso **Fundamentos en Programac
 
 1. Abre el archivo `.cpp` en **Visual Studio 2022**, o compílalo con g++:
    ```
-   g++ examen_final_vehiculos.cpp -o examen
-   ./examen
+   g++ nombre_del_archivo.cpp -o programa
+   ./programa
    ```
 
 ## Lo que aprendí
@@ -23,6 +23,7 @@ Soluciones en C++ de exámenes y ejercicios del curso **Fundamentos en Programac
 - Escribir y leer archivos con `fstream`
 - Organizar un programa en funciones
 - Calcular conteos y porcentajes
+- Generar números aleatorios con `rand()` y mostrarlos en un gráfico
 
 ## Autor
 
