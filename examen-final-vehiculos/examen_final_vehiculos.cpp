@@ -31,14 +31,14 @@ void ejercicio2() {
 		cin >> nombre;
 		do
 		{
-			cout << "Ingrese Tipo de tecnologia(E: Electrico, H: Hibrido, P: Electrico) :" << endl;
+			cout << "Ingrese Tipo de tecnologia (E: Electrico, H: Hibrido, P: Electrico con autonomia extendida):" << endl;
 			cin >> tipo;
 			tipo = toupper(tipo);
-			if (tipo != 'E' && tipo != 'T' && tipo != 'P')
+			if (tipo != 'E' && tipo != 'H' && tipo != 'P')
 			{
 				cout << "Ingrese tipo de tecnologia correcta" << endl;
 			}
-		} while (tipo != 'E' && tipo != 'T' && tipo != 'P');
+		} while (tipo != 'E' && tipo != 'H' && tipo != 'P');
 		do
 		{
 			cout << "Autonomia de recorrido:4 cifras, expresado en km" << endl;
@@ -50,7 +50,7 @@ void ejercicio2() {
 		} while (recorrido < 1000 || recorrido>9999);
 		do
 		{
-			cout << "Ingrese Estado de funcionamiento (0:Operativo, M:Mantenimiento)" << endl;
+			cout << "Ingrese Estado de funcionamiento (O: Operativo, M: Mantenimiento)" << endl;
 			cin >> estado;
 			estado = toupper(estado);
 			if (estado != 'O' && estado != 'M')
