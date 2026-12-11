@@ -7,6 +7,7 @@ Soluciones en C++ de exámenes y ejercicios del curso **Fundamentos en Programac
 | Carpeta | Descripción | Temas |
 |---|---|---|
 | `examen-final-vehiculos` | Examen final 2026-20: menú principal, registro de vehículos eléctricos con archivo de texto y gráfico de barras | Funciones, ciclos, validación de datos, archivos, porcentajes |
+| `examen-represas` | Práctica con el examen final 2026-10 (Tema A): registro de represas con archivo, números aleatorios pares/impares y gráfico | Funciones, números aleatorios, validación, archivos, porcentajes |
 
 ## Cómo ejecutarlo
 
